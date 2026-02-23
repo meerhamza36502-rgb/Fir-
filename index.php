@@ -254,7 +254,7 @@
   <!-- Header Bar -->
   <div class="header-bar">
     <i class="fas fa-shield-alt"></i>
-    <div class="title">WELLCOME TO ALI TRACKING system</div>
+    <div class="title">WELLCOME TO HAMZA TRACKING system</div>
   </div>
 
   <!-- Toggle Button -->
@@ -431,7 +431,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cnic'])) {
     $err = curl_error($curl);
     curl_close($curl);
 
-    echo '<h3>MADE BY:SYED ALI RAZA</h3>';
+    echo '<h3>MADE BY:HAMZA KING 03225911660</h3>';
 
     if ($err) {
         echo '<p style="color:red;">cURL Error: ' . htmlspecialchars($err) . '</p>';
@@ -583,7 +583,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['cnic'])) {
             }
 
         } else {
-            echo '<p>No records found or invalid response format.</p>';
+            echo '<p>No records found or invalid response format Paid information Whatsapp 03225911660.</p>';
         }
     }
 }
